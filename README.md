@@ -1,11 +1,12 @@
-- 👋 Hi, I’m @AdityaGitBash
-- 👀 I’m interested in Android and ios developing
-- 🌱 I’m currently learning java,kotlin.
-- 💞️ I’m looking to collaborate on Android Developing
-- 📫 How to reach me through Mail or Phone Number
-Mail Id:- katariaaditya921@gmail.com
-Phone Number:- 9810087239
+👋 Hi, I'm Aditya Kataria
 
+👀 I'm interested in Data Analytics, Data Visualization, and Business Intelligence.
+
+🌱 I'm currently learning and improving my skills in SQL, Python, Microsoft Excel, and Power BI.
+
+📊 I enjoy working on real-world datasets, data cleaning, exploratory data analysis, and creating interactive dashboards.
+
+💞️ I'm looking to collaborate on Data Analytics, SQL, Python, and Power BI projects. 
 <!---
 AdityaGitBash/AdityaGitBash is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
